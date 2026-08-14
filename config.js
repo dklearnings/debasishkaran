@@ -16,9 +16,9 @@ const CONFIG = {
   // Any valid CSS color value works (hex, rgb, hsl...).
   // Fonts are loaded from Google Fonts automatically — just make sure
   // the family name here matches the "family=" value in index.html's
-  // <link> tag if you change it.
+  // <link> tag if you change it.FFF7EB--0E1316
   theme: {
-    bg: "#0E1316",
+    bg: "#FFF7EB",
     bgElevated: "#151B1F",
     bgCard: "#171E22",
     rule: "rgba(237,239,241,0.09)",
