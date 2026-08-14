@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<meta name="description" content="">
+<!--
+  To change fonts, edit the family names below AND the matching
+  fontDisplay / fontBody / fontMono values in config.js.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="nav-mark" id="nav-mark"></div>
+    <nav class="nav-pipeline" id="nav-pipeline"></nav>
+    <a class="nav-cta" id="nav-cta" href="#"></a>
+  </div>
+</header>
+
+<section id="about" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow" id="hero-eyebrow"><span class="tag"></span><span class="rule"></span></div>
+      <h1 id="hero-headline"></h1>
+      <div class="role-line" id="hero-role"></div>
+      <p class="lead" id="hero-lead"></p>
+      <div class="hero-actions" id="hero-actions"></div>
+      <div class="stat-row" id="hero-stats"></div>
+    </div>
+    <div class="pipeline-viz" id="pipeline-viz" aria-hidden="true"></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section id="expertise" class="section">
+  <div class="wrap">
+    <div class="eyebrow" id="expertise-eyebrow"><span class="tag"></span><span class="rule"></span></div>
+    <div class="section-head">
+      <h2 id="expertise-heading"></h2>
+      <p id="expertise-subheading"></p>
+    </div>
+    <div class="skills-grid" id="skills-grid"></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section id="experience" class="section">
+  <div class="wrap">
+    <div class="eyebrow" id="experience-eyebrow"><span class="tag"></span><span class="rule"></span></div>
+    <div class="section-head">
+      <h2 id="experience-heading"></h2>
+      <p id="experience-subheading"></p>
+    </div>
+    <div class="exp-list" id="exp-list"></div>
+    <div class="exp-earlier" id="exp-earlier"></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section id="credentials" class="section">
+  <div class="wrap">
+    <div class="eyebrow" id="credentials-eyebrow"><span class="tag"></span><span class="rule"></span></div>
+    <div class="section-head">
+      <h2 id="credentials-heading"></h2>
+    </div>
+    <div class="cert-grid" id="cert-grid"></div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="wrap">
+    <div class="eyebrow" id="contact-eyebrow" style="justify-content:center;"><span class="tag"></span></div>
+    <h2 id="contact-heading"></h2>
+    <p id="contact-text"></p>
+    <div class="contact-links" id="contact-links"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" id="footer-text"></div>
+</footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
